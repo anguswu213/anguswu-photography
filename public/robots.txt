@@ -1,0 +1,40 @@
+# Angus Wu Photography — robots.txt
+# All search engines and AI search crawlers are welcome.
+# OAI-SearchBot powers ChatGPT search answers; GPTBot is OpenAI's training crawler.
+# ClaudeBot / Claude-SearchBot (Anthropic), PerplexityBot (Perplexity),
+# Google-Extended (Google AI), Applebot-Extended (Apple AI) are also allowed.
+
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://anguswu.ca/sitemap.xml

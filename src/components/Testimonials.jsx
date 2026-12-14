@@ -3,6 +3,14 @@ import { useRef, useEffect } from 'react'
 const testimonials = [
   {
     quote:
+      '非常推薦 Angus 呢位攝影師！無論係 Pre-wedding 定係 Wedding Day，佢幫我哋影嘅相都好靚！Angus 事前會細心了解我哋鍾意嘅攝影風格、有咩特別想影嘅角度，同埋想捕捉嘅 moment，亦會開會一齊梳理婚禮當日嘅流程同時間安排。佢準備周詳、做事細心，令我哋當日可以好放心咁將拍攝交俾佢。婚禮後交相亦都非常迅速，成品同調色都好靚！多謝 Angus 幫我哋留下咁多珍貴又美好嘅回憶！',
+    summary:
+      'Highly recommend Angus! He took time to understand the style we loved, the angles we wanted and the moments that mattered most, then sat down with us to walk through the wedding-day timeline. He was so well prepared that we could fully relax and trust him with the photography — and our photos came back quickly, beautifully edited.',
+    name: 'Joey & Ryan',
+    detail: 'Wedding · Queen Elizabeth Park',
+  },
+  {
+    quote:
       'We enjoyed the session very much! You were very flexible with ideas and made us feel very comfortable, even though it was our first couple photo session ever. We also appreciate your speedy service — the turnaround time is superb! Highly recommend to anyone who is interested in Japanese-style photography :)) Thank you again!',
     name: 'Christy & Gordon',
     detail: 'Engagement · Stanley Park Cherry Blossom',
